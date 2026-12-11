@@ -8,7 +8,7 @@ Custom 7.5 kg (6.5 kg airframe + 1.0 kg detachable payload) quadcopter simulatio
 
 ## Quickstart Installation
 ```bash
-git clone <YOUR_REPO_URL>
+git clone https://github.com/LowFatBacon/davey-drones-sim
 cd davey-drones-sim
 ./install.sh
 ```
