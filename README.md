@@ -3,8 +3,8 @@
 Custom 7.5 kg (6.5 kg airframe + 1.0 kg detachable payload) quadcopter simulation in PX4 SITL and Gazebo Harmonic (v8.15), featuring a downward-facing L16 thermal camera and an RC-triggered payload drop.
 
 ## Recommended Environment
-- **OS:** Native Ubuntu 24.04 (`noble`) or Linux Mint 22 (`wilma` using the `noble` Gazebo repo).
-- **Note on WSL2:** Avoid WSL2 for QGroundControl + MAVLink forwarding due to Windows-to-WSL UDP packet drops.
+- **OS:** Native Ubuntu 24.04 (`noble`), Windows using WSL 2 -> Ubuntu 24.04
+- **Note on WSL2:** I had issues with WSL2. QGroundControl + MAVLink forwarding was not working well, possibly due to Windows-to-WSL UDP packet drops.
 
 ## Quickstart Installation
 ```bash
