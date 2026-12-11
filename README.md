@@ -70,6 +70,7 @@ python3 ~/davey-drones-sim/scripts/rc_bridge.py
 # Known issues and suggestions for future work
 ## High Priority
 - Using Windows WSL the RC switches are not read by Gazebo. Functions such as arm/disarm and payload release do not work via RC and must be done in QGroundControl or terminal.
+- Add battery life feature. The sim currently does not reflect the battery life of the real drone.
 
 ## Low Priority
 - Fix drone geometry/collision box. The payload attaches to the bottom of the drone box, not actually inside the payload region between the legs. This is because we're using a simple box for collisions rather than the true geometry of the drone. 
